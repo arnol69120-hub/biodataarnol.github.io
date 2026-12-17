@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header
+    
+<h1 align="center">BIODATA DIRI</h1>
+</header>
+ <!--BAGIAN PETUNJUK-->
+ <section id="Petunjuk">
+ </section>
+
+ <!--BAGIAN DATA-->
+ <section id="data">
+    <h2>Biodata pribadi</h2>
+
+    <div class="biodata container">
+
+        <!-- KOTAK 1-->
+         <div class="card">
+
+            <h3>Data Pribadi</h3>
+        
+        <img src="photo.jpeg"
+        alt="foto profil biodata"
+        width="150">
+
+    
+<table>
+    <tr>
+        <td>Nama Lengkap</td>
+        <td> : Arnoldus Jansen</td>
+    </tr>
+
+    <tr>
+        <td>Nama Panggilan</td>
+        <td> : Arnol</td>
+    </tr>
+
+    <tr>
+        <td>Tempat Tanggal Lahir</td>
+        <td> : Timika, 11 Januari 2008</td>
+    </tr>
+
+    <tr>
+        <td>Jenis Kelamin</td>
+        <td> : Laki-laki</td>
+    </tr>
+</table>
+
+<!-- ================================= -->
+<!-- FITUR UMUR OTOMATIS - UBAH DI SINI -->
+<!-- ================================= -->
+
+<div class="umur-container">
+
+    <h3>Perhitungan Umur Otomatis</h3>
+
+    <!-- KALENDER TANGGAL LAHIR -->
+    <label for="tanggalLahir">
+        Pilih Tahun, Bulan dan Tanggal Lahir:
+    </label>
+
+    <input
+        type="date"
+        id="tanggalLahir"
+        value="2008-01-11"
+        onchange="hitungUmur()"
+    >
+
+    <!-- HASIL UMUR OTOMATIS -->
+    <h4>Umur Saya:</h4>
+
+    <p id="hasilUmur">
+        Umur akan muncul otomatis.
+    </p>
+
+</div>
+
+<!-- AKHIR FITUR UMUR OTOMATIS -->
+
+         
+
+         <!-- KOTAK 2-->
+          <div class="card">
+            <h3>Alamat dan kontak</h3>
+
+            <table>
+                <tr>
+                    <td>Nama Ayah,Pekerjaan</td>
+                    <td> : Darius Dion, Tukang</td>
+                </tr>
+                <tr>
+                    <td>Nama Ibu, pekerjaan</td>
+                    <td> : Maria Lidi, IRT</td>
+                    <tr>
+                    <td>Anak ke-dari berapa bersaudara</td>
+                    <td> : Anak ke-2 dari 3 bersaudara</td>
+                </tr>
+                <tr>
+                    <td>Nama dan nomor kontak wali</td>
+                    <td> : Tidak punya walii</td>
+                <tr>
+                    <td>Alamat Orang tua</td>
+                    <td> : Jln Serayu Sp1</td>
+                </tr>
+            </table>
+
+        </div>
+
+    </div>
+
+
+        <!-- KOTAK 3 -->
+         <div class="card">
+            <h3>Pendidikan TK/PAUD</h3>
+            <table>
+                <tr>
+                    <td>Nama Tk/RA/PAUD</td>
+                    <td> : TK Airu Iwauto</td>
+                </tr>
+                <tr>
+                    <td>Kota Kabupaten</td>
+                    <td> : Mimika Papua Tengah</td>
+                </tr>
+                <tr>
+                    <td>Tahun Masuk dan Tahun Lulus</td>
+                    <td> : 2011 - 2013</td>
+                </tr>
+                <tr>
+                    <td>Kenangan atau kegiatan berkesan</td>
+                    <td> : Acara pelepasan TK</td>
+                </tr>
+            </table>
+         </div>
+    </div>
+
+        <!-- KOTAK 4-->
+        <div class="card">
+            <h3>Pendidikan SD/MI</h3>
+            <table> 
+                <tr>
+                    <td>Nama sekolah dan NPSN</td>
+                    <td> : SD inpres timika 1, 60302*92</td>
+                </tr>
+                <tr>
+                    <td>Alamat sekolah</td>
+                    <td> : Jlr Pemuda Sp.1 kamoro Jaya,Mimika Papua tengah</td>
+                </tr>
+                <tr>
+                    <td>Tahun Masuk dan Lulus</td>
+                    <td> : 2013 - 2020</td>
+                </tr>
+                <tr>
+                    <td>Nama Wali kelas 6</td>
+                    <td> : Ibu. Ruti Hatati S.Pd</td>
+                </tr>
+                <tr>
+                    <td>Prestasi atau ekstrakurikuler</td>
+                    <td> : Pramuka</td>
+                </tr>
+                <tr>
+                    <td>Nilai Rata-rata Ijazah</td>
+                    <td> : 74,8</td>
+                </tr>
+             </table>
+        </div>
+
+        <!-- KOTAK 4-->
+         <div class="card">
+            <h3>Pendidikan SMP/MTs</h3>
+            <table>
+                <tr>
+                    <td>Nama sekolah</td>
+                    <td> : SMP Negri 5 Mimika</td>
+                </tr>
+                <tr>
+                    <td>Alamat sekolah</td>
+                    <td> : jalan garuda No.01 Spiv, wonosari Jaya Timika </td>
+                </tr>
+                <tr>
+                    <td>Tahun masuk dan tahun lulus</td>
+                    <td> : 2020 - 2023</td>
+                </tr>
+                <tr>
+                    <td>ekstrakurikuler/OSIS</td>
+                    <td> : Tidak mengikuti</td>
+                </tr>
+                <tr>
+                    <td>Prestasi akademik atau lomba</td>
+                    <td> : Tidak ada</td>
+                </tr>
+                <tr>
+                    <td>Pelajaran favorit</td>
+                    <td> : IPS</td>
+                </tr>
+            </table>
+        </div>
+                            
+        <!-- KOTAK 5-->
+         <div class="card">
+            <h3>Pendidikan SMA/SMK/MA sederajat</h3>
+            <table>
+                <tr>
+                    <td>Nama sekolah dan jenis</td>
+                    <td> : SMKS Petra Bisnis manajemen Mimika</td>
+                </tr>
+                <tr>
+                    <td>Jurusan/peminatan</td>
+                    <td> :Teknik Komputer & jaringan</td>
+                </tr>
+                <tr>
+                    <td>Alamat Sekolah</td>
+                    <td> : Jl. budiutomo no. 134 kecamatan inauga mimika papua tengah</td>
+                </tr>
+                <tr>
+                    <td>Tahun masuk dan Lulus</td>
+                    <td> : 2023-2026</td>
+                </tr>
+                <tr>
+                    <td>Tempat PKL</td>
+                    <td> : Dinas Inspektorat Kabupaten Mimika Papua Tengah</td>
+                </tr>
+                <tr>
+                    <td>Organisasi dan Jabatan</td>
+                    <td> : Penerima Surat dan Tamu</td>
+                </tr>
+                <tr>
+                    <td>Prestasi</td>
+                    <td> : tidak ada</td>
+                </tr>
+                <tr>
+                    <td>Judul tugas akhir/proyek</td>
+                    <td> : Laporan PKL Inspektorat Daerah Kab. Mimika</td>
+                </tr>
+            </table>
+        </div>
+
+        <!--KOTAK 6-->
+        <div class="card">
+            <h3>Perguruan Tinggi</h3>
+            <table>
+                <tr>
+                    <td>Nama perguruan tinggi</td>
+                    <td> : Politeknik Amamapare Timika</td>
+                </tr>
+                <tr>
+                    <td>Jurusan/fakultas</td>
+                    <td> : Teknik</td>
+                </tr>
+                <tr>
+                    <td>Program studi</td>
+                    <td> : Teknologi Rekayasa Internet</td>
+                </tr>
+                <tr>
+                    <td>Jenjang (D3/D4/S1)</td>
+                    <td> : D IV</td>
+                </tr>
+                <tr>
+                    <td>NIM</td>
+                    <td> : 26*830*4002*</td>
+                </tr>
+                <tr>
+                    <td>Angkatan dan semester saat ini</td>
+                    <td> : 2026 semester 1</td>
+                </tr>
+                <tr>
+                    <td>Dosen pembimbing akademik</td>
+                    <td> : Syawal Aprian S.Kom M.kom</td>
+                </tr>
+                <tr>
+                    <td>Status</td>
+                    <td> : Aktif</td>
+                </tr>
+                <tr>
+                    <td>IPK sementara</td>
+                    <td> : Belum ada</td>
+                </tr>
+                <tr>
+                    <td>Mata kuliah fevorit</td>
+                    <td> : Teknik Komputer Dasar</td>
+                </tr>
+                <tr>
+                    <td>Rencana topik tugas akhir</td>
+                    <td> : Belum ada</td>
+                </tr>
+                <tr>
+                    <td>Target Tahun lulus</td>
+                    <td> : 2030 (4Thn)</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- KOTAK 7-->
+         <div class="card">
+            <h3>Organisasi dan kepanitiaan</h3>
+            <table>
+                <tr>
+                    <td>Nama organisasi</td>
+                    <td> : HIMAPRO TEKNOLOGI REKASAYA INTERNET</td>
+                </tr>
+                <tr>
+                    <td>jabatan</td>
+                    <td> : Anggota biasa</td>
+                </tr>
+                <tr>
+                    <td>Priode tahun</td>
+                    <td> : tidak ada</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- KOTAK 8-->
+         <div class="card">
+            <h3>Prestasi dan sertifikat</h3>
+            <table>
+                <tr>
+                    <td>Nama lomba atau sertifikat</td>
+                    <td> : Sertifikat UKK</td>
+                </tr>
+                <tr>
+                    <td>Peyelenggara dan tingkat</td>
+                    <td> : Smk Petra mimika, SMK Uji kompetensi Keahlian</td>
+                </tr>
+                <tr>
+                    <td>Tahun dan peringkat</td>
+                    <td> : 2026, tidak ada</td>
+                </tr>
+            </table>
+         </div>
+
+         <!-- KOTAK 9-->
+          <div class="card">
+            <h3>keahlian dan bahasa</h3>
+            <table>
+                <tr>
+                    <td>Hard skill dengan presentase</td>
+                    <td> : jaringan</td>
+                </tr>
+                <tr>
+                    <td>Soft skil</td>
+                    <td> : kerja sama tim cukup baik</td>
+                </tr>
+                <tr>
+                    <td>bahasa yang dikuasai dan tingkatnya</td>
+                    <td> : bahasa indonesia</td>
+                </tr>
+                <tr>
+                    <td>Perangkat lunak yang dikuasai</td>
+                    <td> : cukup pandai microsoft Office</td>
+                </tr>
+            </table>
+          </div>
+
+          <!-- KOTAK 10-->
+           <div class="card">
+            <h3>Pengalaman dan proyek</h3>
+            <table>
+                <tr>
+                    <td>Magang/kerja paruh waktu</td>
+                    <td> : Inspektorat Daerah Kab Mimika, thn 2026, sebagai penerima surat dan tamu</td>
+                </tr>
+                <tr>
+                    <td>kegatan sosial/relawan</td>
+                    <td> : tidak ada</td>
+                </tr>
+            </table>
+           </div>
+
+           <!-- KOTAK 11-->
+            <div class="card">
+            <h3>profil pribadi</h3>
+            <table>
+                <tr>
+                    <td>Hobi dan minat</td>
+                    <td> : Bermain Bola kaki</td>
+                </tr>
+                <tr>
+                    <td>Motto hidup</td>
+                    <td> : Membanggakan orang tua</td>
+                </tr>
+                <tr>
+                    <td>Cita-cita dan rencana karier</td>
+                    <td> : Polisi</td>
+                </tr>
+                <tr>
+                    <td>Kelebihan dan hal yang ingin diperbaiki</td>
+                    <td> : Tidak ada</td>
+                </tr>
+                <tr>
+                    <td>Deskripsikan singkat diri</td>
+                    <td> : Pekerjaa keras untuk mencapai suatu keinginan</td>
+                </tr>
+            </table>
+            </div>
+</selection>
+
+
+        <!-- BAGIAN PENUTUP -->
+         <footer>
+            <p>&copy; 2026 Arnoldus Jansen</p>
+
+            <p>Terima Kasih telah mengunjungi halaman biodata saya.</p>
+         </footer>
+            
+         <!-- JAVASCRIPT -->
+          <script src="script.js"></script>
+        </body>
+        </html>
